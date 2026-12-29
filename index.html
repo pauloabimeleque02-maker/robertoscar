@@ -3,31 +3,96 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Roberto's Car — Qualidade e confiança em peças automotivas. Atendimento especializado e compromisso com a qualidade.">
-  <meta name="theme-color" content="#11110F">
-  <title>Roberto's Car | Peças Automotivas</title>
 
+  <!-- SEO Básico -->
+  <title>Roberto's Car | Autopeças Especializada em Chevrolet</title>
+  <meta name="description" content="Roberto's Car — Autopeças especializada em Chevrolet. Peças para motor, freios, suspensão, sistema elétrico, filtros e acessórios com atendimento pelo WhatsApp.">
+  <meta name="keywords" content="Roberto's Car, autopeças Chevrolet, peças Chevrolet, peças para motor, freios, suspensão, sistema elétrico, filtros, acessórios automotivos">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="author" content="Roberto's Car">
+  <meta name="theme-color" content="#11110F">
+
+  <!-- Canonical (ajuste para o domínio final quando publicar) -->
+  <link rel="canonical" href="https://robertoscar.com.br/">
+
+  <!-- Open Graph (WhatsApp, Facebook, LinkedIn) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Roberto's Car">
+  <meta property="og:title" content="Roberto's Car | Autopeças Especializada em Chevrolet">
+  <meta property="og:description" content="Qualidade e confiança em peças automotivas, especializada em Chevrolet. Fale com nossa equipe pelo WhatsApp.">
+  <meta property="og:url" content="https://robertoscar.com.br/">
+  <meta property="og:image" content="public/assents/img/interno_robertoscar.webp">
+  <meta property="og:image:alt" content="Ambiente interno da Roberto's Car — especializada em Chevrolet">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Roberto's Car | Autopeças Especializada em Chevrolet">
+  <meta name="twitter:description" content="Encontre as peças que seu Chevrolet precisa com atendimento especializado e compromisso com a qualidade.">
+  <meta name="twitter:image" content="public/assents/img/interno_robertoscar.webp">
+
+  <!-- Ícones e Fontes -->
   <link rel="icon" type="image/jpeg" href="public/assents/img/icone_robertos_car.jpg">
+  <link rel="apple-touch-icon" href="public/assents/img/icone_robertos_car.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style/style.css">
+
+  <!-- Dados Estruturados (Schema.org / JSON-LD) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "AutoPartsStore",
+      "name": "Roberto's Car",
+      "description": "Autopeças especializada em Chevrolet, oferecendo peças para motor, freios, suspensão, sistema elétrico, filtros e acessórios automotivos.",
+      "image": "public/assents/img/interno_robertoscar.webp",
+      "logo": "public/assents/img/icone_robertos_car.jpg",
+      "telephone": "+55-85-8841-1753",
+      "hasMap": "https://maps.app.goo.gl/nnZU2fyHxddWpk9g7",
+      "sameAs": [
+        "https://www.instagram.com/robertoss_car/",
+        "https://maps.app.goo.gl/nnZU2fyHxddWpk9g7"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+55-85-8841-1753",
+        "contactType": "customer service",
+        "availableLanguage": "Portuguese"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "08:00",
+          "closes": "12:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "13:30",
+          "closes": "17:00"
+        }
+      ]
+    }
+  </script>
 </head>
-<body class="no-js-reveal-safe">
+<body>
   <div id="app-header">
     <header class="site-header">
       <div class="container header-inner">
-        <a href="#inicio" class="brand-logo">
+        <a href="#inicio" class="brand-logo" aria-label="Início - Roberto's Car">
           <img src="public/assents/img/icone_robertos_car.jpg" alt="Logo Roberto's Car">
           <span class="brand-name">Roberto's Car</span>
         </a>
-        <nav class="nav-menu">
+        <button class="menu-toggle" id="menu-toggle-fallback" aria-label="Abrir menu" aria-expanded="false">☰</button>
+        <nav class="nav-menu" id="nav-menu-fallback" aria-label="Navegação principal">
           <a href="#inicio">Início</a>
           <a href="#sobre">Sobre Nós</a>
           <a href="#produtos">Produtos</a>
           <a href="#estrutura">Estrutura</a>
           <a href="#contato">Contato</a>
-          <a href="https://wa.me/558588411753?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Roberto's%20Car%20e%20gostaria%20de%20consultar%20uma%20pe%C3%A7a." class="btn btn-gold btn-sm js-whatsapp-link" target="_blank" rel="noopener noreferrer">
+          <a href="https://wa.me/558588411753?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Roberto's%20Car%20e%20gostaria%20de%20consultar%20uma%20pe%C3%A7a%20Chevrolet." class="btn btn-gold btn-sm js-whatsapp-link" target="_blank" rel="noopener noreferrer">
             Fale pelo WhatsApp
           </a>
         </nav>
@@ -41,14 +106,14 @@
       <div class="hero-bg" style="background-image: url('public/assents/img/interno_robertoscar.webp');"></div>
       <div class="hero-overlay"></div>
       <div class="container hero-content reveal is-visible">
-        <span class="badge-gold">Autopeças &amp; Soluções Automotivas</span>
+        <span class="badge-gold">Autopeças • Especializada em Chevrolet</span>
         <h1 class="hero-title">ROBERTO'S <span>CAR</span></h1>
-        <p class="hero-subtitle">Qualidade e confiança em peças automotivas.</p>
+        <p class="hero-subtitle">Qualidade e confiança em peças automotivas, especializada em Chevrolet.</p>
         <p class="hero-text">
-          Encontre as peças que seu veículo precisa com atendimento especializado e compromisso com a qualidade.
+          Encontre as peças que seu Chevrolet precisa com atendimento especializado e compromisso com a qualidade.
         </p>
         <div class="hero-actions">
-          <a href="https://wa.me/558588411753?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Roberto's%20Car%20e%20gostaria%20de%20consultar%20uma%20pe%C3%A7a." class="btn btn-gold js-whatsapp-link" target="_blank" rel="noopener noreferrer">
+          <a href="https://wa.me/558588411753?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Roberto's%20Car%20e%20gostaria%20de%20consultar%20uma%20pe%C3%A7a%20Chevrolet." class="btn btn-gold js-whatsapp-link" target="_blank" rel="noopener noreferrer">
             Fale com nossa equipe
           </a>
           <a href="#sobre" class="btn btn-outline">
@@ -65,15 +130,15 @@
           <span class="section-tag">Sobre Nós</span>
           <h2 class="section-title">Conheça a <span>Roberto's Car</span></h2>
           <p class="section-description">
-            A Roberto's Car trabalha para oferecer soluções em autopeças, buscando atender seus clientes com qualidade, confiança e compromisso. Nosso objetivo é facilitar a busca pelas peças que você precisa, proporcionando um atendimento atencioso e uma experiência de compra satisfatória.
+            A Roberto's Car é especializada em Chevrolet e trabalha para oferecer soluções em autopeças, buscando atender seus clientes com qualidade, confiança e compromisso. Nosso objetivo é facilitar a busca pelas peças que você precisa, proporcionando um atendimento atencioso e uma experiência de compra satisfatória.
           </p>
           <div class="gold-divider"></div>
           <p class="section-note">
-            Atendimento focado em transparência e cuidado com cada detalhe para o seu veículo.
+            Atendimento focado em transparência e cuidado com cada detalhe para o seu Chevrolet.
           </p>
         </div>
         <div class="media-frame reveal is-visible">
-          <img src="public/assents/img/interno_robertoscar.webp" alt="Ambiente interno da Roberto's Car" loading="lazy">
+          <img src="public/assents/img/interno_robertoscar.webp" alt="Ambiente interno da Roberto's Car — especializada em Chevrolet" loading="lazy">
         </div>
       </div>
     </section>
@@ -85,7 +150,7 @@
           <span class="section-tag">Categorias</span>
           <h2 class="section-title">Nossas <span>Autopeças</span></h2>
           <p class="section-description">
-            Consulte nossa equipe para verificar disponibilidade das peças ideais para o seu veículo.
+            Consulte nossa equipe para verificar disponibilidade das peças Chevrolet ideais para o seu veículo.
           </p>
         </div>
         <div id="produtos-grid" class="cards-grid"></div>
@@ -124,7 +189,7 @@
           <span class="section-tag">Fale Conosco</span>
           <h2 class="section-title">Entre em <span>Contato</span></h2>
           <p class="section-description">
-            Precisa de uma peça específica? Fale diretamente com nossa equipe.
+            Precisa de uma peça Chevrolet específica? Fale diretamente com nossa equipe.
           </p>
         </div>
         <div id="contato-container" class="contact-layout reveal is-visible"></div>
@@ -136,22 +201,27 @@
 
   <script type="module" src="src/main.js"></script>
   <script>
-    // Fallback para quando o usuário abre index.html direto via file:// (sem servidor HTTP)
+    // Fallback para quando o site é aberto diretamente via file:// (sem servidor HTTP)
     if (window.location.protocol === "file:") {
       (function () {
-        const waUrl = "https://wa.me/558588411753?text=" + encodeURIComponent("Olá! Vim pelo site da Roberto's Car e gostaria de consultar uma peça.");
+        const mapsUrl = "https://maps.app.goo.gl/nnZU2fyHxddWpk9g7";
+        const igUrl = "https://www.instagram.com/robertoss_car/";
+        const waUrl = "https://wa.me/558588411753?text=" + encodeURIComponent("Olá! Vim pelo site da Roberto's Car e gostaria de consultar uma peça Chevrolet.");
+        const ano = new Date().getFullYear();
+
         const produtos = [
-          ["⚙️", "Peças para motor", "Componentes essenciais para manutenção preventiva e desempenho do motor."],
+          ["⚙️", "Peças para motor", "Componentes essenciais para manutenção preventiva e desempenho de veículos Chevrolet."],
           ["🛑", "Freios", "Soluções para frenagem segura, garantindo estabilidade e proteção."],
           ["🔩", "Suspensão", "Peças que asseguram conforto ao dirigir e firmeza na direção."],
           ["⚡", "Sistema elétrico", "Itens voltados ao funcionamento elétrico confiável do veículo."],
           ["🧰", "Filtros", "Opções para manter ar, combustível e lubrificação em dia."],
           ["🚗", "Acessórios automotivos", "Itens práticos para cuidado, proteção e organização do carro."]
         ];
+
         const diferenciais = [
-          ["🤝", "Atendimento personalizado", "Auxílio direto para encontrar a solução certa para sua necessidade."],
+          ["🤝", "Atendimento personalizado", "Auxílio direto para encontrar a peça Chevrolet certa para sua necessidade."],
           ["🏆", "Compromisso com a qualidade", "Foco em oferecer peças automotivas com segurança e confiabilidade."],
-          ["📦", "Variedade de soluções", "Categorias essenciais para diferentes demandas do seu veículo."],
+          ["📦", "Especialidade em Chevrolet", "Conhecimento direcionado para soluções e manutenção da linha Chevrolet."],
           ["💎", "Confiança e transparência", "Relacionamento claro e respeitoso em todas as etapas do atendimento."]
         ];
 
@@ -162,10 +232,7 @@
 
         const gGrid = document.getElementById("galeria-grid");
         if (gGrid && !gGrid.children.length) {
-          gGrid.innerHTML = `
-            <div class="gallery-item reveal is-visible"><img src="public/assents/img/interno_robertoscar.webp" alt="Ambiente interno da Roberto's Car" loading="lazy"></div>
-            <div class="gallery-item gallery-placeholder reveal is-visible"><strong>Espaço para nova foto</strong><span>Adicione novas imagens em public/assents/img/.</span></div>
-          `;
+          gGrid.innerHTML = `<div class="gallery-item gallery-item--single reveal is-visible"><img src="public/assents/img/interno_robertoscar.webp" alt="Ambiente interno da Roberto's Car — especializada em Chevrolet" loading="lazy"></div>`;
         }
 
         const dGrid = document.getElementById("diferenciais-grid");
@@ -179,17 +246,94 @@
             <div class="contact-list">
               <div class="contact-item"><strong>WhatsApp</strong><a href="${waUrl}" class="btn btn-gold btn-sm" style="margin-top:8px;" target="_blank" rel="noopener noreferrer">Conversar pelo WhatsApp (+55 85 8841-1753)</a></div>
               <div class="contact-item"><strong>Telefone comercial</strong><span>+55 85 8841-1753</span></div>
-              <div class="contact-item"><strong>Endereço</strong><span>[Inserir endereço completo da loja]</span></div>
-              <div class="contact-item"><strong>Horário de funcionamento</strong><span>[Inserir horário de funcionamento]</span></div>
-              <div class="contact-item"><strong>Instagram</strong><a href="https://instagram.com/" target="_blank" rel="noopener noreferrer">[Inserir @instagram]</a></div>
+              <div class="contact-item">
+                <strong>Endereço e Mapa</strong>
+                <span>[Inserir endereço completo da loja]</span>
+                <a href="${mapsUrl}" class="inline-link" target="_blank" rel="noopener noreferrer">Ver localização no Google Maps →</a>
+              </div>
+              <div class="contact-item">
+                <strong>Horário de funcionamento</strong>
+                <ul class="hours-list">
+                  <li class="hours-row"><span>Segunda-feira</span><strong>08:00–12:00 • 13:30–17:00</strong></li>
+                  <li class="hours-row"><span>Terça-feira</span><strong>08:00–12:00 • 13:30–17:00</strong></li>
+                  <li class="hours-row"><span>Quarta-feira</span><strong>08:00–12:00 • 13:30–17:00</strong></li>
+                  <li class="hours-row"><span>Quinta-feira</span><strong>08:00–12:00 • 13:30–17:00</strong></li>
+                  <li class="hours-row"><span>Sexta-feira (Ano Novo / Dia da Fraternidade Universal)</span><strong>08:00–12:00 • 13:30–17:00</strong></li>
+                  <li class="hours-row"><span>Sábado</span><strong>Fechado</strong></li>
+                  <li class="hours-row"><span>Domingo</span><strong>Fechado</strong></li>
+                </ul>
+                <small class="hours-note">Os horários podem ser diferentes em feriados.</small>
+              </div>
+              <div class="contact-item"><strong>Instagram</strong><a href="${igUrl}" class="inline-link" target="_blank" rel="noopener noreferrer">@robertoss_car</a></div>
             </div>
-            <div class="map-placeholder"><h3>Mapa da localização</h3><p>Adicione a URL do Google Maps em <strong>src/config.js</strong>.</p></div>
+            <div class="map-card">
+              <div class="map-preview" role="img" aria-label="Prévia do mapa da Roberto's Car">
+                <div class="map-preview-grid"></div>
+                <div class="map-preview-pin">
+                  <span class="map-pin-dot" aria-hidden="true"></span>
+                  <strong>Roberto's Car</strong>
+                  <small>Especializada em Chevrolet</small>
+                </div>
+                <div class="map-preview-overlay">
+                  <h3>Localização no Google Maps</h3>
+                  <p>Acesse a rota e as informações da loja diretamente no Google Maps.</p>
+                  <a href="${mapsUrl}" class="btn btn-gold btn-sm" target="_blank" rel="noopener noreferrer">Abrir no Google Maps</a>
+                </div>
+              </div>
+            </div>
           `;
         }
 
         const footer = document.getElementById("app-footer");
         if (footer && !footer.children.length) {
-          footer.innerHTML = `<footer class="site-footer"><div class="container"><div class="footer-bottom">© ${new Date().getFullYear()} Roberto's Car. Todos os direitos reservados.</div></div></footer>`;
+          footer.innerHTML = `
+            <footer class="site-footer">
+              <div class="container">
+                <div class="footer-grid">
+                  <div class="footer-col">
+                    <div class="brand-logo" style="margin-bottom:14px;">
+                      <img src="public/assents/img/icone_robertos_car.jpg" alt="Logo Roberto's Car">
+                      <span class="brand-name">Roberto's Car</span>
+                    </div>
+                    <p style="font-size:0.92rem; max-width:340px;">Autopeças especializada em Chevrolet, com foco em qualidade, confiança e atendimento especializado.</p>
+                  </div>
+                  <div class="footer-col">
+                    <h4>Navegação</h4>
+                    <ul>
+                      <li><a href="#inicio">Início</a></li>
+                      <li><a href="#sobre">Sobre Nós</a></li>
+                      <li><a href="#produtos">Produtos</a></li>
+                      <li><a href="#estrutura">Estrutura</a></li>
+                      <li><a href="#contato">Contato</a></li>
+                    </ul>
+                  </div>
+                  <div class="footer-col">
+                    <h4>Contato &amp; Social</h4>
+                    <ul>
+                      <li>+55 85 8841-1753</li>
+                      <li><a href="${mapsUrl}" target="_blank" rel="noopener noreferrer">Localização (Google Maps)</a></li>
+                      <li><a href="${waUrl}" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+                      <li><a href="${igUrl}" target="_blank" rel="noopener noreferrer">Instagram (@robertoss_car)</a></li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="footer-bottom">© ${ano} Roberto's Car. Todos os direitos reservados.</div>
+              </div>
+            </footer>
+          `;
+        }
+
+        const btn = document.getElementById("menu-toggle-fallback");
+        const nav = document.getElementById("nav-menu-fallback");
+        if (btn && nav) {
+          btn.addEventListener("click", () => {
+            const isOpen = nav.classList.toggle("is-open");
+            btn.setAttribute("aria-expanded", String(isOpen));
+          });
+          nav.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => {
+            nav.classList.remove("is-open");
+            btn.setAttribute("aria-expanded", "false");
+          }));
         }
       })();
     }

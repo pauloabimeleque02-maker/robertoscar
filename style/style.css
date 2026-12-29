@@ -390,7 +390,7 @@ a {
 /* Gallery */
 .gallery-grid {
   display: grid;
-  grid-template-columns: 2fr 1fr;
+  grid-template-columns: 1fr;
   gap: 22px;
 }
 
@@ -403,28 +403,12 @@ a {
   position: relative;
 }
 
-.gallery-item img {
+.gallery-item img,
+.gallery-item--single img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  max-height: 440px;
-}
-
-.gallery-placeholder {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  padding: 28px;
-  color: var(--gold);
-  border-style: dashed;
-}
-
-.gallery-placeholder span {
-  color: var(--beige);
-  font-size: 0.9rem;
-  margin-top: 8px;
+  max-height: 540px;
 }
 
 /* Contact */
@@ -462,24 +446,162 @@ a {
   font-size: 0.98rem;
 }
 
-.map-placeholder {
-  background: rgba(41, 39, 25, 0.48);
-  border: 1px dashed var(--gold);
-  border-radius: var(--radius);
-  min-height: 300px;
+.inline-link {
+  display: inline-block;
+  margin-top: 6px;
+  color: var(--gold-light);
+  font-size: 0.92rem;
+}
+
+.inline-link:hover,
+.inline-link:focus-visible {
+  color: var(--gold);
+  text-decoration: underline;
+}
+
+.hours-list {
+  list-style: none;
+  display: grid;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.hours-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  font-size: 0.9rem;
+  border-bottom: 1px dashed rgba(212, 180, 61, 0.18);
+  padding-bottom: 6px;
+}
+
+.hours-row strong {
+  display: inline;
+  color: var(--white);
+  font-size: 0.88rem;
+  letter-spacing: 0;
+  text-transform: none;
+  text-align: right;
+}
+
+.hours-note {
+  display: block;
+  margin-top: 10px;
+  color: rgba(243, 235, 210, 0.75);
+  font-size: 0.82rem;
+}
+
+/* Map Card & Preview */
+.map-card {
+  display: flex;
+  flex-direction: column;
   height: 100%;
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid var(--border-gold);
+  background: var(--olive-deep);
+}
+
+.map-frame {
+  flex: 1;
+  min-height: 360px;
+}
+
+.map-frame iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 360px;
+  filter: invert(92%) hue-rotate(180deg) contrast(92%) brightness(88%);
+}
+
+.map-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 18px;
+  background: rgba(17, 17, 15, 0.92);
+  border-top: 1px solid var(--border-gold);
+  font-size: 0.9rem;
+}
+
+.map-preview {
+  position: relative;
+  flex: 1;
+  min-height: 420px;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
+  gap: 22px;
+  padding: 32px 24px;
   text-align: center;
-  padding: 28px;
-  color: var(--beige);
+  background: radial-gradient(circle at center, rgba(212, 180, 61, 0.14), rgba(17, 17, 15, 0.96) 72%);
+  overflow: hidden;
 }
 
-.map-placeholder h3 {
+.map-preview-grid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(to right, rgba(212, 180, 61, 0.12) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(212, 180, 61, 0.12) 1px, transparent 1px);
+  background-size: 44px 44px;
+  mask-image: radial-gradient(circle at center, #000 35%, transparent 88%);
+  pointer-events: none;
+}
+
+.map-preview-pin {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 14px 20px;
+  border-radius: 12px;
+  background: rgba(17, 17, 15, 0.9);
+  border: 1px solid var(--gold);
+  box-shadow: var(--shadow);
+}
+
+.map-pin-dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--gold);
+  box-shadow: 0 0 0 6px rgba(212, 180, 61, 0.25);
+  margin-bottom: 4px;
+}
+
+.map-preview-pin strong {
+  color: var(--white);
+  font-size: 0.98rem;
+}
+
+.map-preview-pin small {
+  color: var(--gold-light);
+  font-size: 0.8rem;
+}
+
+.map-preview-overlay {
+  position: relative;
+  z-index: 1;
+  max-width: 380px;
+}
+
+.map-preview-overlay h3 {
   color: var(--gold);
   margin-bottom: 8px;
+}
+
+.map-preview-overlay p {
+  color: var(--beige);
+  font-size: 0.92rem;
+  margin-bottom: 16px;
 }
 
 /* Footer */
@@ -521,7 +643,7 @@ a {
   color: rgba(243, 235, 210, 0.78);
 }
 
-/* Scroll Reveal (sempre visível por padrão para evitar bloqueio em file://) */
+/* Scroll Reveal */
 .reveal,
 .reveal.is-visible {
   opacity: 1;
@@ -563,7 +685,6 @@ a {
   }
 
   .grid-2,
-  .gallery-grid,
   .contact-layout,
   .footer-grid {
     grid-template-columns: 1fr;

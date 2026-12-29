@@ -1,23 +1,39 @@
 export const SITE_CONFIG = {
   empresa: "Roberto's Car",
+  especialidade: "Especializada em Chevrolet",
   logo: "public/assents/img/icone_robertos_car.jpg",
   fotoInterna: "public/assents/img/interno_robertoscar.webp",
   whatsappNumero: "558588411753",
   whatsappExibicao: "+55 85 8841-1753",
-  whatsappMensagem: "Olá! Vim pelo site da Roberto's Car e gostaria de consultar uma peça.",
+  whatsappMensagem: "Olá! Vim pelo site da Roberto's Car e gostaria de consultar uma peça Chevrolet.",
   telefone: "+55 85 8841-1753",
   endereco: "[Inserir endereço completo da loja]",
-  horario: "[Inserir horário de funcionamento]",
-  instagram: "[Inserir @instagram]",
-  instagramUrl: "https://instagram.com/",
-  mapaEmbedUrl: ""
+  mapsUrl: "https://maps.app.goo.gl/nnZU2fyHxddWpk9g7",
+  // Preencha com o endereço completo ou "latitude,longitude" para carregar o mapa real no iframe
+  mapaQuery: "",
+  mapaEmbedUrl: "",
+  horarioObservacao: "Os horários podem ser diferentes em feriados.",
+  horarios: [
+    { dia: "Segunda-feira", periodos: ["08:00–12:00", "13:30–17:00"] },
+    { dia: "Terça-feira", periodos: ["08:00–12:00", "13:30–17:00"] },
+    { dia: "Quarta-feira", periodos: ["08:00–12:00", "13:30–17:00"] },
+    { dia: "Quinta-feira", periodos: ["08:00–12:00", "13:30–17:00"] },
+    {
+      dia: "Sexta-feira (Ano Novo / Dia da Fraternidade Universal)",
+      periodos: ["08:00–12:00", "13:30–17:00"]
+    },
+    { dia: "Sábado", periodos: ["Fechado"] },
+    { dia: "Domingo", periodos: ["Fechado"] }
+  ],
+  instagram: "@robertoss_car",
+  instagramUrl: "https://www.instagram.com/robertoss_car/"
 };
 
 export const CATEGORIAS_PRODUTOS = [
   {
     icone: "⚙️",
     titulo: "Peças para motor",
-    descricao: "Componentes essenciais para manutenção preventiva e desempenho do motor."
+    descricao: "Componentes essenciais para manutenção preventiva e desempenho de veículos Chevrolet."
   },
   {
     icone: "🛑",
@@ -50,7 +66,7 @@ export const DIFERENCIAIS = [
   {
     icone: "🤝",
     titulo: "Atendimento personalizado",
-    descricao: "Auxílio direto para encontrar a solução certa para sua necessidade."
+    descricao: "Auxílio direto para encontrar a peça Chevrolet certa para sua necessidade."
   },
   {
     icone: "🏆",
@@ -59,8 +75,8 @@ export const DIFERENCIAIS = [
   },
   {
     icone: "📦",
-    titulo: "Variedade de soluções",
-    descricao: "Categorias essenciais para diferentes demandas do seu veículo."
+    titulo: "Especialidade em Chevrolet",
+    descricao: "Conhecimento direcionado para soluções e manutenção da linha Chevrolet."
   },
   {
     icone: "💎",
@@ -73,11 +89,6 @@ export const GALERIA = [
   {
     tipo: "imagem",
     src: "public/assents/img/interno_robertoscar.webp",
-    alt: "Ambiente interno da Roberto's Car"
-  },
-  {
-    tipo: "placeholder",
-    titulo: "Espaço para nova foto",
-    texto: "Adicione novas imagens em public/assents/img/ e liste em src/config.js."
+    alt: "Ambiente interno da Roberto's Car — especializada em Chevrolet"
   }
 ];

@@ -51,17 +51,17 @@ function init() {
     });
   }
 
-  // Animação suave ao rolar a página
+  // Animação leve ao rolar mantendo visibilidade garantida
   const observer = new IntersectionObserver(
     (entries) => {
       entries.forEach((entry) => {
         if (entry.isIntersecting) {
-          entry.target.classList.add("is-visible");
+          entry.target.classList.add("is-visible", "reveal-animate");
           observer.unobserve(entry.target);
         }
       });
     },
-    { threshold: 0.14 }
+    { threshold: 0.08 }
   );
 
   document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
