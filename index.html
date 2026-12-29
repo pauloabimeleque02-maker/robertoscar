@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Roberto's Car — Qualidade e confiança em peças automotivas. Atendimento especializado e compromisso com a qualidade.">
+  <meta name="theme-color" content="#11110F">
+  <title>Roberto's Car | Peças Automotivas</title>
+
+  <link rel="icon" type="image/jpeg" href="public/assents/img/icone_robertos_car.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style/style.css">
+</head>
+<body>
+  <div id="app-header"></div>
+
+  <main>
+    <!-- Seção 2 — Banner Principal (Hero) -->
+    <section id="inicio" class="hero">
+      <div class="hero-bg" style="background-image: url('public/assents/img/interno_robertoscar.webp');"></div>
+      <div class="hero-overlay"></div>
+      <div class="container hero-content reveal">
+        <span class="badge-gold">Autopeças &amp; Soluções Automotivas</span>
+        <h1 class="hero-title">ROBERTO'S <span>CAR</span></h1>
+        <p class="hero-subtitle">Qualidade e confiança em peças automotivas.</p>
+        <p class="hero-text">
+          Encontre as peças que seu veículo precisa com atendimento especializado e compromisso com a qualidade.
+        </p>
+        <div class="hero-actions">
+          <a href="#" class="btn btn-gold js-whatsapp-link" target="_blank" rel="noopener noreferrer">
+            Fale com nossa equipe
+          </a>
+          <a href="#sobre" class="btn btn-outline">
+            Conheça nossa empresa
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção 3 — Sobre a Empresa -->
+    <section id="sobre" class="section section-dark">
+      <div class="container grid-2 align-center">
+        <div class="reveal">
+          <span class="section-tag">Sobre Nós</span>
+          <h2 class="section-title">Conheça a <span>Roberto's Car</span></h2>
+          <p class="section-description">
+            A Roberto's Car trabalha para oferecer soluções em autopeças, buscando atender seus clientes com qualidade, confiança e compromisso. Nosso objetivo é facilitar a busca pelas peças que você precisa, proporcionando um atendimento atencioso e uma experiência de compra satisfatória.
+          </p>
+          <div class="gold-divider"></div>
+          <p class="section-note">
+            Atendimento focado em transparência e cuidado com cada detalhe para o seu veículo.
+          </p>
+        </div>
+        <div class="media-frame reveal">
+          <img src="public/assents/img/interno_robertoscar.webp" alt="Ambiente interno da Roberto's Car" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção 4 — Produtos -->
+    <section id="produtos" class="section section-olive">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Categorias</span>
+          <h2 class="section-title">Nossas <span>Autopeças</span></h2>
+          <p class="section-description">
+            Consulte nossa equipe para verificar disponibilidade das peças ideais para o seu veículo.
+          </p>
+        </div>
+        <div id="produtos-grid" class="cards-grid"></div>
+      </div>
+    </section>
+
+    <!-- Seção 5 — Nossa Estrutura -->
+    <section id="estrutura" class="section section-dark">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Ambiente Físico</span>
+          <h2 class="section-title">Conheça nossa <span>estrutura</span></h2>
+          <p class="section-description">
+            Espaço organizado e preparado para receber você com agilidade e segurança.
+          </p>
+        </div>
+        <div id="galeria-grid" class="gallery-grid"></div>
+      </div>
+    </section>
+
+    <!-- Seção 6 — Diferenciais -->
+    <section id="diferenciais" class="section section-olive">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Por que nos escolher</span>
+          <h2 class="section-title">Nossos <span>Diferenciais</span></h2>
+        </div>
+        <div id="diferenciais-grid" class="cards-grid cards-grid-4"></div>
+      </div>
+    </section>
+
+    <!-- Seção 7 — Contato -->
+    <section id="contato" class="section section-dark">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Fale Conosco</span>
+          <h2 class="section-title">Entre em <span>Contato</span></h2>
+          <p class="section-description">
+            Precisa de uma peça específica? Fale diretamente com nossa equipe.
+          </p>
+        </div>
+        <div id="contato-container" class="contact-layout reveal"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="app-footer"></div>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
