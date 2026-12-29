@@ -5,7 +5,7 @@ export const SITE_CONFIG = {
   fotoInterna: "public/assents/img/interno_robertoscar.webp",
   whatsappNumero: "558588411753",
   whatsappExibicao: "+55 85 8841-1753",
-  whatsappMensagem: "Olá! Vim pelo site da Roberto's Car e gostaria de consultar uma peça Chevrolet.",
+  whatsappMensagem: "Olá! Vim pelo site da Roberto's Car e gostaria de consultar um serviço para Chevrolet.",
   telefone: "+55 85 8841-1753",
   endereco: "[Inserir endereço completo da loja]",
   mapsUrl: "https://maps.app.goo.gl/nnZU2fyHxddWpk9g7",
@@ -29,36 +29,46 @@ export const SITE_CONFIG = {
   instagramUrl: "https://www.instagram.com/robertoss_car/"
 };
 
-export const CATEGORIAS_PRODUTOS = [
+export const SERVICOS_AUTOMOTIVOS = [
   {
     icone: "⚙️",
-    titulo: "Peças para motor",
-    descricao: "Componentes essenciais para manutenção preventiva e desempenho de veículos Chevrolet."
+    titulo: "Motor",
+    descricao: "Mantenha seu motor em perfeitas condições de funcionamento, garantindo a potência e eficiência do seu carro."
+  },
+  {
+    icone: "🕹️",
+    titulo: "Caixa de Marcha",
+    descricao: "Realizamos o cuidado necessário para que sua caixa de marcha esteja sempre em perfeito sincronismo, proporcionando trocas suaves."
+  },
+  {
+    icone: "🔍",
+    titulo: "Inspeção",
+    descricao: "Não deixe escapar nenhum detalhe! Realizamos inspeções minuciosas para identificar possíveis problemas e evitar surpresas indesejadas."
   },
   {
     icone: "🛑",
     titulo: "Freios",
-    descricao: "Soluções para frenagem segura, garantindo estabilidade e proteção."
+    descricao: "Sua segurança é nossa prioridade! Oferecemos serviços completos de freio para garantir frenagens eficientes e precisas."
   },
   {
-    icone: "🔩",
-    titulo: "Suspensão",
-    descricao: "Peças que asseguram conforto ao dirigir e firmeza na direção."
+    icone: "🛢️",
+    titulo: "Troca de Óleo",
+    descricao: "Nosso serviço de troca de óleo é o carro chefe! Utilizamos os melhores produtos para manter seu motor protegido e com desempenho máximo."
   },
   {
-    icone: "⚡",
-    titulo: "Sistema elétrico",
-    descricao: "Itens voltados ao funcionamento elétrico confiável do veículo."
+    icone: "📋",
+    titulo: "Revisão Automóvel",
+    descricao: "Não deixe a manutenção para depois! Realizamos revisões completas, cuidando de todos os aspectos do seu veículo."
   },
   {
-    icone: "🧰",
-    titulo: "Filtros",
-    descricao: "Opções para manter ar, combustível e lubrificação em dia."
+    icone: "⛓️",
+    titulo: "Correia Dentada",
+    descricao: "A correia dentada é fundamental para o funcionamento do motor. Realizamos a substituição adequada, garantindo a durabilidade e segurança do seu veículo."
   },
   {
-    icone: "🚗",
-    titulo: "Acessórios automotivos",
-    descricao: "Itens práticos para cuidado, proteção e organização do carro."
+    icone: "🚿",
+    titulo: "Limpeza de Bico",
+    descricao: "Mantenha o sistema de injeção de combustível limpo e eficiente com nosso serviço de limpeza de bico. Melhore o desempenho e economia do carro!"
   }
 ];
 
@@ -66,12 +76,12 @@ export const DIFERENCIAIS = [
   {
     icone: "🤝",
     titulo: "Atendimento personalizado",
-    descricao: "Auxílio direto para encontrar a peça Chevrolet certa para sua necessidade."
+    descricao: "Auxílio direto para encontrar o serviço certo para sua necessidade."
   },
   {
     icone: "🏆",
     titulo: "Compromisso com a qualidade",
-    descricao: "Foco em oferecer peças automotivas com segurança e confiabilidade."
+    descricao: "Foco em oferecer manutenção automotiva com segurança e confiabilidade."
   },
   {
     icone: "📦",

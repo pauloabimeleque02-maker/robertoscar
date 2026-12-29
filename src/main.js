@@ -1,5 +1,5 @@
 import {
-  CATEGORIAS_PRODUTOS,
+  SERVICOS_AUTOMOTIVOS,
   DIFERENCIAIS,
   GALERIA
 } from "./config.js";
@@ -23,7 +23,7 @@ function init() {
   const footerEl = document.getElementById("app-footer");
 
   if (headerEl) headerEl.innerHTML = renderHeader();
-  if (produtosEl) produtosEl.innerHTML = renderProdutos(CATEGORIAS_PRODUTOS);
+  if (produtosEl) produtosEl.innerHTML = renderProdutos(SERVICOS_AUTOMOTIVOS);
   if (galeriaEl) galeriaEl.innerHTML = renderGaleria(GALERIA);
   if (diferenciaisEl) diferenciaisEl.innerHTML = renderDiferenciais(DIFERENCIAIS);
   if (contatoEl) contatoEl.innerHTML = renderContato();

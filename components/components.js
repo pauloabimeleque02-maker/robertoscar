@@ -28,7 +28,7 @@ export function renderHeader() {
         <nav class="nav-menu" id="nav-menu" aria-label="Navegação principal">
           <a href="#inicio">Início</a>
           <a href="#sobre">Sobre Nós</a>
-          <a href="#produtos">Produtos</a>
+          <a href="#produtos">Serviços</a>
           <a href="#estrutura">Estrutura</a>
           <a href="#contato">Contato</a>
           <a href="${getWhatsAppLink()}" class="btn btn-gold btn-sm" target="_blank" rel="noopener noreferrer">
@@ -40,8 +40,8 @@ export function renderHeader() {
   `;
 }
 
-export function renderProdutos(categorias) {
-  return categorias
+export function renderProdutos(servicos) {
+  return servicos
     .map(
       (item) => `
         <article class="card reveal is-visible">
@@ -184,7 +184,7 @@ export function renderFooter() {
               <span class="brand-name">${SITE_CONFIG.empresa}</span>
             </div>
             <p style="font-size:0.92rem; max-width:340px;">
-              Autopeças ${SITE_CONFIG.especialidade.toLowerCase()}, com foco em qualidade, confiança e atendimento especializado.
+              ${SITE_CONFIG.especialidade}, com foco em qualidade, confiança e atendimento especializado.
             </p>
           </div>
           <div class="footer-col">
@@ -192,7 +192,7 @@ export function renderFooter() {
             <ul>
               <li><a href="#inicio">Início</a></li>
               <li><a href="#sobre">Sobre Nós</a></li>
-              <li><a href="#produtos">Produtos</a></li>
+              <li><a href="#produtos">Serviços</a></li>
               <li><a href="#estrutura">Estrutura</a></li>
               <li><a href="#contato">Contato</a></li>
             </ul>
