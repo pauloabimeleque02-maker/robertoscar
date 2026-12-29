@@ -13,15 +13,34 @@
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style/style.css">
 </head>
-<body>
-  <div id="app-header"></div>
+<body class="no-js-reveal-safe">
+  <div id="app-header">
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#inicio" class="brand-logo">
+          <img src="public/assents/img/icone_robertos_car.jpg" alt="Logo Roberto's Car">
+          <span class="brand-name">Roberto's Car</span>
+        </a>
+        <nav class="nav-menu">
+          <a href="#inicio">Início</a>
+          <a href="#sobre">Sobre Nós</a>
+          <a href="#produtos">Produtos</a>
+          <a href="#estrutura">Estrutura</a>
+          <a href="#contato">Contato</a>
+          <a href="https://wa.me/558588411753?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Roberto's%20Car%20e%20gostaria%20de%20consultar%20uma%20pe%C3%A7a." class="btn btn-gold btn-sm js-whatsapp-link" target="_blank" rel="noopener noreferrer">
+            Fale pelo WhatsApp
+          </a>
+        </nav>
+      </div>
+    </header>
+  </div>
 
   <main>
     <!-- Seção 2 — Banner Principal (Hero) -->
     <section id="inicio" class="hero">
       <div class="hero-bg" style="background-image: url('public/assents/img/interno_robertoscar.webp');"></div>
       <div class="hero-overlay"></div>
-      <div class="container hero-content reveal">
+      <div class="container hero-content reveal is-visible">
         <span class="badge-gold">Autopeças &amp; Soluções Automotivas</span>
         <h1 class="hero-title">ROBERTO'S <span>CAR</span></h1>
         <p class="hero-subtitle">Qualidade e confiança em peças automotivas.</p>
@@ -29,7 +48,7 @@
           Encontre as peças que seu veículo precisa com atendimento especializado e compromisso com a qualidade.
         </p>
         <div class="hero-actions">
-          <a href="#" class="btn btn-gold js-whatsapp-link" target="_blank" rel="noopener noreferrer">
+          <a href="https://wa.me/558588411753?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Roberto's%20Car%20e%20gostaria%20de%20consultar%20uma%20pe%C3%A7a." class="btn btn-gold js-whatsapp-link" target="_blank" rel="noopener noreferrer">
             Fale com nossa equipe
           </a>
           <a href="#sobre" class="btn btn-outline">
@@ -42,7 +61,7 @@
     <!-- Seção 3 — Sobre a Empresa -->
     <section id="sobre" class="section section-dark">
       <div class="container grid-2 align-center">
-        <div class="reveal">
+        <div class="reveal is-visible">
           <span class="section-tag">Sobre Nós</span>
           <h2 class="section-title">Conheça a <span>Roberto's Car</span></h2>
           <p class="section-description">
@@ -53,7 +72,7 @@
             Atendimento focado em transparência e cuidado com cada detalhe para o seu veículo.
           </p>
         </div>
-        <div class="media-frame reveal">
+        <div class="media-frame reveal is-visible">
           <img src="public/assents/img/interno_robertoscar.webp" alt="Ambiente interno da Roberto's Car" loading="lazy">
         </div>
       </div>
@@ -62,7 +81,7 @@
     <!-- Seção 4 — Produtos -->
     <section id="produtos" class="section section-olive">
       <div class="container">
-        <div class="section-header reveal">
+        <div class="section-header reveal is-visible">
           <span class="section-tag">Categorias</span>
           <h2 class="section-title">Nossas <span>Autopeças</span></h2>
           <p class="section-description">
@@ -76,7 +95,7 @@
     <!-- Seção 5 — Nossa Estrutura -->
     <section id="estrutura" class="section section-dark">
       <div class="container">
-        <div class="section-header reveal">
+        <div class="section-header reveal is-visible">
           <span class="section-tag">Ambiente Físico</span>
           <h2 class="section-title">Conheça nossa <span>estrutura</span></h2>
           <p class="section-description">
@@ -90,7 +109,7 @@
     <!-- Seção 6 — Diferenciais -->
     <section id="diferenciais" class="section section-olive">
       <div class="container">
-        <div class="section-header reveal">
+        <div class="section-header reveal is-visible">
           <span class="section-tag">Por que nos escolher</span>
           <h2 class="section-title">Nossos <span>Diferenciais</span></h2>
         </div>
@@ -101,14 +120,14 @@
     <!-- Seção 7 — Contato -->
     <section id="contato" class="section section-dark">
       <div class="container">
-        <div class="section-header reveal">
+        <div class="section-header reveal is-visible">
           <span class="section-tag">Fale Conosco</span>
           <h2 class="section-title">Entre em <span>Contato</span></h2>
           <p class="section-description">
             Precisa de uma peça específica? Fale diretamente com nossa equipe.
           </p>
         </div>
-        <div id="contato-container" class="contact-layout reveal"></div>
+        <div id="contato-container" class="contact-layout reveal is-visible"></div>
       </div>
     </section>
   </main>
@@ -116,5 +135,64 @@
   <div id="app-footer"></div>
 
   <script type="module" src="src/main.js"></script>
+  <script>
+    // Fallback para quando o usuário abre index.html direto via file:// (sem servidor HTTP)
+    if (window.location.protocol === "file:") {
+      (function () {
+        const waUrl = "https://wa.me/558588411753?text=" + encodeURIComponent("Olá! Vim pelo site da Roberto's Car e gostaria de consultar uma peça.");
+        const produtos = [
+          ["⚙️", "Peças para motor", "Componentes essenciais para manutenção preventiva e desempenho do motor."],
+          ["🛑", "Freios", "Soluções para frenagem segura, garantindo estabilidade e proteção."],
+          ["🔩", "Suspensão", "Peças que asseguram conforto ao dirigir e firmeza na direção."],
+          ["⚡", "Sistema elétrico", "Itens voltados ao funcionamento elétrico confiável do veículo."],
+          ["🧰", "Filtros", "Opções para manter ar, combustível e lubrificação em dia."],
+          ["🚗", "Acessórios automotivos", "Itens práticos para cuidado, proteção e organização do carro."]
+        ];
+        const diferenciais = [
+          ["🤝", "Atendimento personalizado", "Auxílio direto para encontrar a solução certa para sua necessidade."],
+          ["🏆", "Compromisso com a qualidade", "Foco em oferecer peças automotivas com segurança e confiabilidade."],
+          ["📦", "Variedade de soluções", "Categorias essenciais para diferentes demandas do seu veículo."],
+          ["💎", "Confiança e transparência", "Relacionamento claro e respeitoso em todas as etapas do atendimento."]
+        ];
+
+        const pGrid = document.getElementById("produtos-grid");
+        if (pGrid && !pGrid.children.length) {
+          pGrid.innerHTML = produtos.map(([i, t, d]) => `<article class="card reveal is-visible"><div class="card-icon">${i}</div><h3>${t}</h3><p>${d}</p></article>`).join("");
+        }
+
+        const gGrid = document.getElementById("galeria-grid");
+        if (gGrid && !gGrid.children.length) {
+          gGrid.innerHTML = `
+            <div class="gallery-item reveal is-visible"><img src="public/assents/img/interno_robertoscar.webp" alt="Ambiente interno da Roberto's Car" loading="lazy"></div>
+            <div class="gallery-item gallery-placeholder reveal is-visible"><strong>Espaço para nova foto</strong><span>Adicione novas imagens em public/assents/img/.</span></div>
+          `;
+        }
+
+        const dGrid = document.getElementById("diferenciais-grid");
+        if (dGrid && !dGrid.children.length) {
+          dGrid.innerHTML = diferenciais.map(([i, t, d]) => `<article class="card reveal is-visible"><div class="card-icon">${i}</div><h3>${t}</h3><p>${d}</p></article>`).join("");
+        }
+
+        const cBox = document.getElementById("contato-container");
+        if (cBox && !cBox.children.length) {
+          cBox.innerHTML = `
+            <div class="contact-list">
+              <div class="contact-item"><strong>WhatsApp</strong><a href="${waUrl}" class="btn btn-gold btn-sm" style="margin-top:8px;" target="_blank" rel="noopener noreferrer">Conversar pelo WhatsApp (+55 85 8841-1753)</a></div>
+              <div class="contact-item"><strong>Telefone comercial</strong><span>+55 85 8841-1753</span></div>
+              <div class="contact-item"><strong>Endereço</strong><span>[Inserir endereço completo da loja]</span></div>
+              <div class="contact-item"><strong>Horário de funcionamento</strong><span>[Inserir horário de funcionamento]</span></div>
+              <div class="contact-item"><strong>Instagram</strong><a href="https://instagram.com/" target="_blank" rel="noopener noreferrer">[Inserir @instagram]</a></div>
+            </div>
+            <div class="map-placeholder"><h3>Mapa da localização</h3><p>Adicione a URL do Google Maps em <strong>src/config.js</strong>.</p></div>
+          `;
+        }
+
+        const footer = document.getElementById("app-footer");
+        if (footer && !footer.children.length) {
+          footer.innerHTML = `<footer class="site-footer"><div class="container"><div class="footer-bottom">© ${new Date().getFullYear()} Roberto's Car. Todos os direitos reservados.</div></div></footer>`;
+        }
+      })();
+    }
+  </script>
 </body>
 </html>

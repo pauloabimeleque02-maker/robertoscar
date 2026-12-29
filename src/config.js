@@ -2,15 +2,14 @@ export const SITE_CONFIG = {
   empresa: "Roberto's Car",
   logo: "public/assents/img/icone_robertos_car.jpg",
   fotoInterna: "public/assents/img/interno_robertoscar.webp",
-  // Substitua apenas os números (DDI + DDD + número)
-  whatsappNumero: "5500000000000",
+  whatsappNumero: "558588411753",
+  whatsappExibicao: "+55 85 8841-1753",
   whatsappMensagem: "Olá! Vim pelo site da Roberto's Car e gostaria de consultar uma peça.",
-  telefone: "[Inserir telefone comercial]",
+  telefone: "+55 85 8841-1753",
   endereco: "[Inserir endereço completo da loja]",
   horario: "[Inserir horário de funcionamento]",
   instagram: "[Inserir @instagram]",
   instagramUrl: "https://instagram.com/",
-  // Se tiver o iframe do Google Maps, cole a URL do src aqui
   mapaEmbedUrl: ""
 };
 
